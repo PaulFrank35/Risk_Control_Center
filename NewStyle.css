@@ -1,0 +1,514 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&display=swap');
+@import url("https://use.typekit.net/jld6qps.css");
+
+body {
+    font-family: "urw-din", "Noto Sans TC", sans-serif;
+    font-style: normal;
+}
+
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6,
+.btn,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+    {
+    font-family: "urw-din", "Noto Sans TC", sans-serif;
+    font-style: normal;
+}
+
+.clock_24 {
+    margin: 0;
+    padding: .3em;
+}
+
+.text-pupl {
+    color: #3f00b5;
+}
+
+.border-pupl {
+    border: 2px solid #5700be !important;
+}
+
+
+
+
+.clock_24 span {
+    margin-right: .025rem;
+    font-weight: 600;
+    color: white;
+    padding-left: .2rem;
+    padding-right: .2rem;
+    border-radius: .15rem;
+    cursor: default;
+}
+
+.clock_24_model span {
+    font-weight: 600;
+    color: white;
+    padding-left: .5rem;
+    padding-right: .5rem;
+    border-radius: .15rem;
+    cursor: pointer;
+    text-align: center;
+}
+
+.time_am {
+    margin-right: .25rem !important;
+}
+
+.select_time {
+    border: 3px solid #231155;
+}
+
+tbody tr {
+    font-weight: 600;
+}
+
+.popover {
+    font-family: "urw-din", "Noto Sans TC", sans-serif;
+    font-style: normal;
+}
+
+.select2-container .select2-selection--multiple .select2-selection__choice {
+    background-color: #656565;
+}
+
+.btn-outline-success.active {
+    background-color: #10c469;
+    color: white;
+}
+
+.btn-outline-info.active {
+    background-color: #35b8e0;
+    color: white;
+}
+
+.btn-outline-primary.active {
+    background-color: #536de6;
+    color: white;
+}
+
+.btn-success2 {
+    background-color: #5700be;
+    color: white;
+}
+
+.btn-success2:hover {
+    background-color: #591ba2;
+    color: white;
+}
+
+.type0_table {
+    display: none;
+}
+
+.type5_table {
+    display: none;
+}
+
+.type6_table {
+    display: none;
+}
+
+
+
+
+.plat_list h4 {
+    margin: 0;
+
+}
+
+.plat_list h4 span {
+    font-weight: 400;
+}
+
+
+
+
+
+
+
+
+
+
+
+.type-text {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.sticky_bottom {
+    position: sticky;
+    bottom: 0;
+}
+
+.text-blod-1 {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: white;
+    background-color: #656565;
+}
+
+.text-blod-2 {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #7c00c9;
+    border: 2px solid #656565;
+}
+
+.form-border {
+    border: 2px solid #656565;
+}
+
+.text-bold-700 {
+    font-weight: 700;
+}
+
+.text-bold-900 {
+    font-weight: 900;
+}
+
+.text-blod-primary {
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #5700be;
+}
+
+.one_hour_w {
+    overflow-x: scroll;
+}
+
+.am_hour {
+    text-align: center;
+    display: inline-block;
+    margin-right: .2rem;
+}
+
+.am_hour div {
+    padding: .2rem;
+    font-weight: 900;
+    text-align: left;
+    padding-left: 1rem;
+    font-size: 1rem;
+}
+
+.bg-primary-dark {
+    background-color: #363a9a;
+}
+
+
+.plat_list li {
+    margin-bottom: .5rem;
+}
+
+.fire_btn i {
+    display: none;
+}
+
+.bootstrap-timepicker-widget {
+    display: none !important;
+}
+
+.height-400 {
+    height: 400px;
+}
+
+.bg-info2 {
+    background-color: #ffc400;
+}
+
+.input-group-text {
+    font-weight: 700;
+}
+
+.no-spinner::-webkit-inner-spin-button,
+.no-spinner::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.no-spinner {
+    -moz-appearance: textfield;
+}
+
+.border-darkpm {
+    border-color: #3f00b5 !important;
+}
+
+.group-table-am th {
+    padding: .2rem 1rem .2rem 1rem;
+    color: #ffa803;
+}
+
+.group-table-am th span {
+    font-weight: 100;
+    color: #ffc049;
+}
+
+.group-table-pm th {
+    padding: .2rem 1rem .2rem 1rem;
+    color: #3f00b5;
+}
+
+.group-table-pm th span {
+    font-weight: 100;
+    color: #9277c4;
+}
+
+.bg-pm {
+    background-color: #e1e7ff;
+}
+
+
+.group-table-am tbody td input {
+    text-align: center;
+    padding: 0rem .2rem !important;
+}
+
+.group-table-pm tbody td input {
+    text-align: center;
+    padding: 0rem .2rem !important;
+}
+
+.shadow-xl {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+
+.btn-danger2 {
+    --ct-btn-color: #fff;
+    --ct-btn-bg: #5700be;
+    --ct-btn-border-color: #25006a;
+    --ct-btn-hover-color: #fff;
+    --ct-btn-hover-bg: #25006a;
+    --ct-btn-hover-border-color: #25006a;
+    --ct-btn-focus-shadow-rgb: 255, 116, 116;
+    --ct-btn-active-color: #fff;
+    --ct-btn-active-bg: #dd0000;
+    --ct-btn-active-border-color: #ec5454;
+    --ct-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+    --ct-btn-disabled-color: #fff;
+    --ct-btn-disabled-bg: #ff5b5b;
+    --ct-btn-disabled-border-color: #ff5b5b;
+}
+
+.open_fire {
+    background-color:
+}
+
+.rounded-table {
+    border-radius: 10px;
+    overflow: hidden;
+    /* 如果需要裁切角落多餘元素 */
+}
+
+.bg-warning-subtle {
+    background-color: #fff1c9 !important;
+}
+
+.bg-open-fire {
+    background: #c40000;
+    background: linear-gradient(90deg, rgba(196, 0, 0, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 218, 69, 1) 100%);
+}
+
+.uil-minus-circle {
+    display: none;
+}
+
+.ri-number-5 {
+    display: none;
+}
+
+.ri-number-6 {
+    display: none;
+}
+
+.clock_24 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem;
+    /* 控制間距 */
+}
+
+.clock_24 span {
+    padding: 0 .3rem;
+    display: inline-block;
+    border-radius: .25rem;
+    /* 保持原有特性 */
+}
+
+
+
+
+
+
+
+.type_table thead tr > th:first-child {
+    position: sticky;
+    left: 0;
+    /* 不可透明 */
+    z-index: 3;
+}
+
+.type_table tr > td:first-child {
+    position: sticky;
+    left: 0;
+    background-color: #fff;
+    /* 不可透明 */
+    z-index: 3;
+}
+
+
+.type_table td:first-child {
+    position: sticky;
+    left: 0;
+    background-color: white;
+    z-index: 1;
+}
+
+.primary-tooltip {
+    font-weight: 600;
+    font-family: "urw-din", "Noto Sans TC", sans-serif;
+    font-style: normal;
+}
+
+.info-tooltip {
+    font-weight: 600;
+    font-family: "urw-din", "Noto Sans TC", sans-serif;
+    font-style: normal;
+}
+
+.dark-tooltip {
+    font-weight: 600;
+    font-family: "urw-din", "Noto Sans TC", sans-serif;
+    font-style: normal;
+}
+
+.group-table-am th.th-gray,
+.group-table-am th.th-gray span,
+.group-table-pm th.th-gray,
+.group-table-pm th.th-gray span,
+.group-table-am td.td-gray,
+.group-table-am td.td-gray span,
+.group-table-pm td.td-gray,
+.group-table-pm td.td-gray span {
+    background-color: #ebe9e9 !important;
+    /* 灰底 */
+    color: #666 !important;
+    /* 文字顏色 */
+}
+
+
+.group-table-am th.th-gray {
+    color: black;
+}
+
+
+
+@keyframes flashBorder {
+    0% {
+        box-shadow: 0 0 8px 2px #ffc107;
+    }
+
+    100% {
+        box-shadow: none;
+    }
+}
+
+td.flash-highlight {
+    animation: flashBorder 0.8s ease-out;
+}
+
+
+
+
+
+
+
+
+
+
+/*
+.type_table.clickable tr.highlighted {
+    border: 2px solid #5600bc !important;
+    color: white;
+}
+
+.type_table.clickable tr.highlighted td:first-child {
+    border: 1px 0 2px 2px solid #5600bc;
+    background-color: #5600bc !important;
+    color: white;
+}
+*/
+
+
+
+@media (min-width: 576px) {
+    .am_hour {
+        width: 6%;
+    }
+}
+
+@media (min-width: 992px) {
+
+    .modal-lg,
+    .modal-xl {
+        --ct-modal-width: 1000px;
+    }
+
+    .am_hour {
+        width: 6%;
+    }
+}
+
+
+@media (max-width: 991px) {
+
+    .none_type_word {
+        display: none;
+    }
+
+    .uil-minus-circle {
+        display: block;
+    }
+
+    .type_5_word {
+        display: none;
+    }
+
+    .ri-number-5 {
+        display: block;
+    }
+
+    .type_6_word {
+        display: none;
+    }
+
+    .ri-number-6 {
+        display: block;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+/*
+.pz-2 {
+    bottom: 6px;
+}
+*/
